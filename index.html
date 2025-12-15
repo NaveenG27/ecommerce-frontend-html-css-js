@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>E-Shopee</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    
+    <nav class="navbar navbar-expand-lg bg-dark  sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#" style="margin-left: 100px;"><strong>E-Shopee</strong></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="electronics.html">Electronics</a></li>
+        <li class="nav-item"><a class="nav-link active" href="smartwatches.html">Smartwatches</a></li>
+        <li class="nav-item"><a class="nav-link active" href="speakers.html">Speakers</a></li>
+      </ul>
+      
+      <!-- Signup Button -->
+      <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#signupModal">Sign Up</button>
+    </div>
+  </div>
+</nav>
+
+<!-- Signup Modal -->
+<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title" id="signupModalLabel">Sign Up</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="username" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="username" placeholder="Enter your name" required>
+          </div>
+          <div class="mb-3">
+            <label for="useremail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="useremail" placeholder="Enter your email" required>
+          </div>
+          <div class="mb-3">
+            <label for="userpassword" class="form-label">Password</label>
+            <input type="password" class="form-control" id="userpassword" placeholder="Enter password" required>
+          </div>
+          <button type="submit" class="btn btn-warning w-100">Register</button>
+        </form>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+
+<!--img navbar-->
+<nav class="navbar navbar-expand-lg  mt-4">
+  <div class="container d-flex justify-content-center gap-5">
+
+    <!-- Mobiles & Tablets -->
+    <a href="mobiles-tablets.html" class="category-link text-center">
+      <img src="Images/Mobiles-tablets.webp" alt="Mobiles" height="120" width="120">
+      <span>Mobiles & Tablets</span>
+    </a>
+
+    <!-- Fashion -->
+    <a href="fashion.html" class="category-link text-center">
+      <img src="Images/Fashion.jpeg" alt="Fashion" height="120" width="150">
+      <span>Fashion</span>
+    </a>
+
+    <!-- Electronics -->
+    <a href="electronics.html" class="category-link text-center">
+      <img src="Images/Electronics.jpg" alt="Electronics" height="120" width="150">
+      <span>Electronics</span>
+    </a>
+
+    <!-- Furnitures -->
+    <a href="furniture.html" class="category-link text-center">
+      <img src="Images/Furnitures.webp" alt="Furnitures" height="120" width="150">
+      <span>Furnitures</span>
+    </a>
+
+    <!-- TV & Appliances -->
+    <a href="tv-appliances.html" class="category-link text-center">
+      <img src="Images/Tvs's & Applainces.jpg" alt="TV & Appliances" height="120" width="150">
+      <span>TV & Appliances</span>
+    </a>
+
+    <!-- Groceries -->
+    <a href="groceries.html" class="category-link text-center">
+      <img src="Images/groceries.jpg" alt="Groceries" height="120" width="150">
+      <span>Groceries</span>
+    </a>
+
+  </div>
+</nav>
+
+
+<!--carousels-->
+
+<div id="carouselExampleIndicators" class="carousel slide mt-3">
+  
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <a href="homeessentials.html">
+      <img src="Images/Carousel 1.webp" class="d-block w-100" alt="Offers Banner">
+    </a>
+    </div>
+    <div class="carousel-item">
+      <img src="Images/Carousel 2.webp" class="d-block w-100" alt="Offers Banner">
+    </div>
+    <div class="carousel-item">
+      <a href="mobiles-tablets.html">
+      <img src="Images/Carousel 3.webp" class="d-block w-100" alt="Offers Banner">
+      </a>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+    <div class="mt-3">
+      <img src="Images/Single Banner 1.webp" class="d-block w-100" alt="Offers">
+    </div><br>
+
+  
+  <div > <strong class="ms-5">Top Deals<br>&nbsp</strong></div>
+<nav class="navbar navbar-expand-lg">
+  <div class="d-flex flex-column align-items-center" style="margin-left: 3rem;">
+    <a href="fans-geysers.html" class="category-link text-center text-decoration-none">
+      <img src="Images/Geysers1.jpg" alt="Fans & Geysers" height="190px" width="170px">
+      <span> & Geysers <br><strong>starts from ₹999</strong></span>
+    </a>
+  </div>
+
+  <div class="d-flex flex-column align-items-center" style="margin-left: 5rem;">
+    <a href="homeessentials.html" class="category-link text-center text-decoration-none">
+      <img src="Images/Home Essentials1.webp" alt="Home Essentials" height="190px" width="170px">
+      <span>Home Essentials <br><strong>shop now!</strong></span>
+    </a>
+  </div>
+
+  <div class="d-flex flex-column align-items-center" style="margin-left: 5rem;">
+    <a href="projectors.html" class="category-link text-center text-decoration-none">
+      <img src="Images/Projectors1.webp" alt="Projector" height="190px" width="170px">
+      <span>Projector<br><strong>shop now!</strong></span>
+    </a>
+  </div>
+
+  <div class="d-flex flex-column align-items-center" style="margin-left: 5rem;">
+    <a href="smartwatches.html" class="category-link text-center text-decoration-none">
+      <img src="Images/Smart Watches1.webp" alt="Smart Watches" height="190px" width="180px">
+      <span>Fastrack Smart Watches<br><strong>from ₹1,399</strong></span>
+    </a>
+  </div>
+
+  <div class="d-flex flex-column align-items-center" style="margin-left: 5rem;">
+    <a href="printer.html" class="category-link text-center text-decoration-none">
+      <img src="Images/Printers1.webp" alt="Printers" height="190px" width="170px">
+      <span>Printers <br><strong>from ₹2,336</strong></span>
+    </a>
+  </div>
+
+  <div class="d-flex flex-column align-items-center" style="margin-left: 5rem;">
+    <a href="speakers.html" class="category-link text-center text-decoration-none">
+      <img src="Images/Speakers1.webp" alt="Speakers" height="190px" width="170px">
+      <span>Portable Speakers<br><strong>shop now!</strong></span>
+    </a>
+  </div>
+</nav>
+
+
+  <div class="container-fluid mt-4">
+    <div class="row g-2"> <div class="col-6 col-lg-3">
+            <a href="electronics.html" class="d-block">
+                <img src="Images/Banner click1.webp" class="img-fluid rounded" alt="Electronics offers banner">
+            </a>
+        </div>
+        <div class="col-6 col-lg-3">
+            <a href="tv-appliances.html" class="d-block">
+                <img src="Images/Banner click2.webp" class="img-fluid rounded" alt="Tv's & Applainces Offer">
+            </a>
+        </div>
+        <div class="col-6 col-lg-3">
+            <a href="electronics.html" class="d-block">
+                <img src="Images/Banner click3.webp" class="img-fluid rounded" alt="Electronics offers banner">
+            </a>
+        </div>
+        <div class="col-6 col-lg-3">
+            <a href="furniture.html" class="d-block">
+                <img src="Images/Banner click4.webp" class="img-fluid rounded" alt="Home & Living Deals">
+            </a>
+        </div>
+    </div>
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+     <div class="container text-center mt-5 mb-5">
+    <h3 class="mb-4">Top Brands</h3>
+    <div class="row align-items-center">
+        <div class="col-6 col-md-2 mb-3">
+            <img src="data:image/png;base64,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" class="img-fluid" alt="Apple">
+        </div>
+        <div class="col-6 col-md-2 mb-3">
+            <img src="data:image/png;base64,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" class="img-fluid" alt="Samsung">
+        </div>
+        <div class="col-6 col-md-2 mb-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg" class="img-fluid" alt="Xiaomi">
+        </div>
+        <div class="col-6 col-md-2 mb-3">
+            <img src="https://logos-world.net/wp-content/uploads/2023/03/OnePlus-Logo.jpg" class="img-fluid" alt="OnePlus">
+        </div>
+        <div class="col-6 col-md-2 mb-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Lenovo_Global_Corporate_Logo.png/1280px-Lenovo_Global_Corporate_Logo.png" class="img-fluid" alt="Lenovo">
+        </div>
+        <div class="col-6 col-md-2 mb-3">
+            <img src="https://i.pinimg.com/736x/b5/d2/37/b5d237b333492ca81808ef0ec85e74f5.jpg" class="img-fluid" alt="Realme">
+        </div>
+    </div>
+</div>
+
+    <footer class="bg-dark text-white pt-5 pb-4 mt-5">
+    <div class="container text-md-left">
+        <div class="row text-md-left">
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">E-Shopee</h5>
+                <p>E-Shopee is your one-stop online destination for all your shopping needs, offering a wide range of products from electronics to fashion, all at unbeatable prices.</p>
+            </div>
+
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+                <p>
+                    <a href="#" class="text-white" style="text-decoration: none;">Home</a>
+                </p>
+                <p>
+                    <a href="#" class="text-white" style="text-decoration: none;">Shop All</a>
+                </p>
+                <p>
+                    <a href="mobiles-tablets.html" class="text-white" style="text-decoration: none;">Mobiles & Tablets</a>
+                </p>
+                <p>
+                    <a href="electronics.html" class="text-white" style="text-decoration: none;">Electronics</a>
+                </p>
+            </div>
+
+            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact Us</h5>
+                <p>
+                    <i class="fas fa-home mr-3"></i> 123 E-Shopee Street, City, Country
+                </p>
+                <p>
+                    <i class="fas fa-envelope mr-3"></i> info@eshopee.com
+                </p>
+                <p>
+                    <i class="fas fa-phone mr-3"></i> +01 234 567 89
+                </p>
+                <p>
+                    <i class="fas fa-print mr-3"></i> +01 234 567 90
+                </p>
+            </div>
+
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Connect With Us</h5>
+                <div class="social-links">
+                    <ul class="list-unstyled list-inline">
+                        <li class="list-inline-item">
+                            <a href="https://www.facebook.com/" class="btn-floating btn-sm text-white" style="font-size: 23px;"><i class="fab fa-facebook"></i></a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="https://x.com/" class="btn-floating btn-sm text-white" style="font-size: 23px;"><i class="fab fa-twitter"></i></a>
+                        </li>
+                        
+                        <li class="list-inline-item">
+                            <a href="https://in.linkedin.com/" class="btn-floating btn-sm text-white" style="font-size: 23px;"><i class="fab fa-linkedin-in"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr class="mb-4">
+        <div class="row align-items-center">
+            <div class="col-md-7 col-lg-8">
+                <p class="text-center text-md-start">
+                    © 2025 All Rights Reserved by <a href="#" style="text-decoration: none;"><strong class="text-warning">E-Shopee</strong></a>
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+.category-link {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease, color 0.3s ease;
+  
+}
+
+.category-link img {
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-link:hover img {
+  transform: scale(1.05); /* zoom on hover */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.category-link span {
+  display: block;
+  margin-top: 8px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  
+}
+
+.category-link:hover span {
+  color: #0063f8; /* Bootstrap primary color */
+}
+.navbar .nav-link, .navbar-brand {
+  color: white !important;
+}
+
+
+.navbar-nav .nav-link {
+  position: relative;
+  color: #fff200; 
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0; 
+  width: 0;
+  height: 2px; /* thickness of underline */
+  background-color: #fff200; /* underline color */
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/*shop card img*/
+.card-img-top {
+    height: 200px;        /* fixed image height */
+    object-fit: contain;  /* scale images inside without stretching */
+  }
+  .card-body {
+    display: flex;
+    flex-direction: column;
+  }
+  .card-body .btn {
+    margin-top: auto;     /* pushes button to the bottom */
+  }
+  .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+}
+
+.card:hover {
+  transform: translateY(-8px); /* lift the card */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* add shadow */
+}
+.card .btn:hover {
+  background-color: #fbf700; /* darker blue */
+  transform: scale(1.05);
+  transition: all 0.2s ease-in-out;
+}
